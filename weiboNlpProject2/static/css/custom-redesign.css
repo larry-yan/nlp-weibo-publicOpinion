@@ -1,0 +1,330 @@
+/* ============================================
+   克制设计系统 - 中央民族大学配色版
+   温和且有反差的视觉效果
+   ============================================ */
+
+/* 色彩变量 - 中央民族大学官方配色 */
+:root {
+    --color-primary: #8B1A1A; /* 深红色（主色） */
+    --color-secondary: #F5F5F0; /* 米白色（背景） */
+    --color-accent: #C9A961; /* 金色（强调色） */
+    --color-border: #D4C5B0; /* 浅棕色边框 */
+    --color-text-primary: #2C2C2C; /* 深灰色文字 */
+    --color-text-secondary: #666666; /* 次要文字 */
+    --color-bg-card: #FFFFFF; /* 卡片背景 */
+}
+
+/* 移除特定元素的圆角 */
+.card,
+.btn,
+.form-control,
+.dropdown-menu,
+.badge,
+.alert,
+.modal-content,
+.custom-control-label:before {
+    border-radius: 0 !important;
+}
+
+/* 全局文字颜色 */
+body {
+    color: var(--color-text-primary) !important;
+    background: var(--color-secondary) !important;
+}
+
+/* 卡片重新设计 - 无圆角、无阴影、强边框 */
+.card {
+    background: var(--color-bg-card) !important;
+    border: 2px solid var(--color-primary) !important;
+    box-shadow: none !important;
+    margin-bottom: 24px;
+    padding: 0;
+}
+
+.card:hover {
+    border-color: var(--color-accent) !important;
+    transform: translateY(-2px);
+    transition: all 0.2s ease;
+}
+
+.card-body {
+    padding: 32px !important;
+    background: var(--color-bg-card) !important;
+    color: var(--color-text-primary) !important;
+}
+
+.card-header {
+    background: var(--color-primary) !important;
+    color: #FFFFFF !important;
+    border-bottom: none !important;
+    padding: 16px 32px !important;
+    border-radius: 0 !important;
+}
+
+.card-header .card-title {
+    color: #FFFFFF !important;
+}
+
+/* 移除所有阴影效果 */
+.shadow,
+.shadow-sm,
+.shadow-lg {
+    box-shadow: none !important;
+}
+
+/* 侧边栏 - 深红色背景 */
+.iq-sidebar {
+    background: var(--color-primary) !important;
+    border-right: 2px solid var(--color-primary) !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+}
+
+.iq-sidebar-logo {
+    border-radius: 0 !important;
+}
+
+.iq-sidebar-logo a span {
+    color: #FFFFFF !important;
+}
+
+/* 侧边栏菜单项 */
+.sidebar-default .iq-sidebar-menu .side-menu li a {
+    border-radius: 0 !important;
+    color: #FFFFFF !important;
+}
+
+.sidebar-default .iq-sidebar-menu .side-menu li.active > a {
+    background-color: var(--color-accent) !important;
+    border-radius: 0 !important;
+    color: var(--color-text-primary) !important;
+}
+
+.sidebar-default .iq-sidebar-menu .side-menu li a:hover {
+    background-color: rgba(201, 169, 97, 0.3) !important;
+    border-radius: 0 !important;
+    color: #FFFFFF !important;
+}
+
+.sidebar-default .iq-sidebar-menu .side-menu .px-3 span {
+    color: #E0E0E0 !important;
+}
+
+/* 侧边栏SVG图标颜色 */
+.sidebar-default .iq-sidebar-menu svg {
+    stroke: #FFFFFF !important;
+}
+
+.sidebar-default .iq-sidebar-menu .side-menu li.active svg {
+    stroke: var(--color-text-primary) !important;
+}
+
+/* 顶部导航栏 */
+.iq-top-navbar {
+    background: #FFFFFF !important;
+    border-bottom: 2px solid var(--color-primary) !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+}
+
+.iq-top-navbar .navbar-list li a,
+.iq-top-navbar .user-name {
+    color: var(--color-text-primary) !important;
+}
+
+/* 主内容区域 */
+.content-page {
+    background: var(--color-secondary) !important;
+    background-image: none !important;
+}
+
+.wrapper {
+    background: var(--color-secondary) !important;
+}
+
+/* 页面容器 */
+.container-fluid {
+    background: transparent !important;
+}
+
+/* 按钮系统 */
+.btn {
+    border-radius: 0 !important;
+    padding: 12px 32px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-width: 2px !important;
+    transition: all 0.2s ease;
+}
+
+.btn-primary {
+    background: var(--color-primary) !important;
+    color: #FFFFFF !important;
+    border-color: var(--color-primary) !important;
+}
+
+.btn-primary:hover {
+    background: var(--color-accent) !important;
+    color: var(--color-text-primary) !important;
+    border-color: var(--color-accent) !important;
+}
+
+.btn-secondary {
+    background: transparent !important;
+    color: var(--color-primary) !important;
+    border-color: var(--color-primary) !important;
+}
+
+.btn-secondary:hover {
+    background: var(--color-primary) !important;
+    color: #FFFFFF !important;
+}
+
+/* 表格样式 */
+.table {
+    border: 2px solid var(--color-primary) !important;
+    border-radius: 0 !important;
+    background: var(--color-bg-card) !important;
+}
+
+.table thead th {
+    background: var(--color-primary) !important;
+    color: #FFFFFF !important;
+    border: none !important;
+    padding: 16px !important;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.table td {
+    padding: 16px !important;
+    border-bottom: 1px solid var(--color-border) !important;
+    color: var(--color-text-primary) !important;
+}
+
+.table tbody tr:hover {
+    background: #FFF9F0 !important;
+}
+
+/* 标题样式 */
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700 !important;
+    letter-spacing: -0.02em !important;
+    color: var(--color-text-primary) !important;
+}
+
+.font-weight-bold {
+    color: var(--color-text-primary) !important;
+}
+
+/* 信息卡片数值样式 */
+.card-body h5 {
+    font-size: 36px !important;
+    font-weight: 700 !important;
+    color: var(--color-primary) !important;
+    line-height: 1 !important;
+}
+
+.card-body p.text-secondary {
+    font-size: 14px !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.1em !important;
+    color: var(--color-text-secondary) !important;
+    margin-bottom: 8px !important;
+}
+
+/* 列表样式 */
+.list-style-3 li {
+    border-bottom: 1px solid var(--color-border) !important;
+    border-radius: 0 !important;
+}
+
+.list-style-3 li:hover {
+    background: #FFF9F0 !important;
+}
+
+.list-style-3 li p,
+.list-style-3 li h6 {
+    color: var(--color-text-primary) !important;
+}
+
+/* 下拉菜单 */
+.dropdown-menu {
+    border: 2px solid var(--color-primary) !important;
+    border-radius: 0 !important;
+    background: #FFFFFF !important;
+}
+
+.dropdown-item {
+    color: var(--color-text-primary) !important;
+}
+
+.dropdown-item:hover {
+    background: var(--color-accent) !important;
+    color: #FFFFFF !important;
+}
+
+/* 徽章 */
+.badge {
+    border-radius: 0 !important;
+    padding: 4px 12px !important;
+    font-weight: 600 !important;
+}
+
+/* 输入框 */
+.form-control {
+    border-radius: 0 !important;
+    border: 2px solid var(--color-border) !important;
+    background: #FFFFFF !important;
+    color: var(--color-text-primary) !important;
+}
+
+.form-control:focus {
+    border-color: var(--color-accent) !important;
+    box-shadow: none !important;
+}
+
+/* 面包屑导航 */
+.breadcrumb-item,
+.breadcrumb-item a {
+    color: var(--color-text-primary) !important;
+}
+
+.breadcrumb-item.active {
+    color: var(--color-primary) !important;
+}
+
+/* 页脚 */
+.iq-footer {
+    background: transparent !important;
+    color: var(--color-text-secondary) !important;
+}
+
+/* 确保所有文本可读 */
+p, span, div, a {
+    color: inherit;
+}
+
+/* 链接颜色 */
+a {
+    color: var(--color-primary) !important;
+}
+
+a:hover {
+    color: var(--color-accent) !important;
+}
+
+/* 图表容器 */
+#article7fbl,
+#articleTypeZb,
+#commentUserZb {
+    border-radius: 0 !important;
+}
+
+/* 确保加载动画可见 */
+#loading {
+    background: var(--color-secondary) !important;
+}
